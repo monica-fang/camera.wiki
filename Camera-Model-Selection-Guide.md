@@ -13,6 +13,8 @@ http://digital.ni.com/public.nsf/allkb/1948AE3264ECF42E86257D00007305D5
 
 ## 3. Smallest feature that you want to detect
 
+"To make an accurate measurement on the image, you need to use a minimum of two pixels per smallest feature that you want to detect. To do the calculation for the minimum sensor resolution, multiply two (pixels/smallest feature) times the size (in real-world units) of the field of view divided by the size of the smallest feature as shown in the following equation:"
+
   a.  Smallest feature = 2 * FOV / Image resolution;
       FOV = Work distance / Focal length * Sensor size;
       Sensor size = Pixel size * Image resolution.
